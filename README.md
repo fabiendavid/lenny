@@ -163,6 +163,8 @@ Here are some projects that have been built using this transcript archive:
 
 **[Lenny's Knowledge Graph](https://lennysgraph.vercel.app/)** by [Eze Actis Grosso](https://www.linkedin.com/in/fractionaltech/) - Explore concepts, frameworks, guests, and books across 330+ episodes. Find connections, ask questions, and get answers with the exact episode and timestamp—click straight to that moment on YouTube.
 
+**[Skillsmith](https://github.com/Smith-Horn/skillsmith)** by Smith-Horn – An MCP server for Claude Code skill discovery featuring Lenny skills by Refound AI in an indexed Vector DB, enabling semantic search across 14,000+ skills including product management wisdom from Lenny's Podcast.
+
 Have you built something with these transcripts? Open a PR to add your project to this list!
 
 ## Disclaimer
