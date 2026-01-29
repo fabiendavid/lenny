@@ -163,6 +163,8 @@ Here are some projects that have been built using this transcript archive:
 
 **[Lenny's Knowledge Graph](https://lennysgraph.vercel.app/)** by [Eze Actis Grosso](https://www.linkedin.com/in/fractionaltech/) - Explore concepts, frameworks, guests, and books across 330+ episodes. Find connections, ask questions, and get answers with the exact episode and timestamp—click straight to that moment on YouTube.
 
+**[Lenny RPG](https://www.lennyrpg.fun/)** by [Ben Shih](https://www.linkedin.com/in/hbshih/) - A simple RPG game inspired by Lenny’s podcast episodes, where you can explore a pixel world like in the old days, test your product knowledge by getting challenged by guests from the podcast, and capture podcast guests like Pokémon when you win.
+
 Have you built something with these transcripts? Open a PR to add your project to this list!
 
 ## Disclaimer
