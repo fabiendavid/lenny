@@ -117,6 +117,8 @@ If you notice any issues with the transcripts or metadata, please open an issue 
 
 Here are some projects that have been built using this transcript archive:
 
+**[Awesome PM Skills](https://github.com/udimenkes/awesome-pm-skills)** by [Udi Menkes](https://linkedin.com/in/udimenkes) - 28 AI-powered PM builder skills that transform Claude Code and Cursor into a world-class product management partner. Features actionable frameworks from 300+ episodes including zero-to-launch playbooks, strategic decision-making, stakeholder navigation, and growth-embedded development patterns from top PMs at Airbnb, OpenAI, Figma, and Stripe.
+
 **[Lenny Playbook](https://lilys.ai/collections/141200?s=1)** by LilysAI – Turns Lenny Podcast transcripts into structured notes, visual infographics, and a chat interface to explore ideas and get actionable answers.
 
 **[Learn from Lenny](https://x.com/learnfromlenny)** by [@IamAdiG](https://x.com/IamAdiG) - An AI agent on X that provides credible product advice based on Lenny's podcasts. Tag it to get spot-on advice with no fluff.
