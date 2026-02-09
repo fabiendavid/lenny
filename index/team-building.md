@@ -22,3 +22,8 @@ Episodes discussing **team building**:
 - [Rachel Lockett](../episodes/rachel-lockett/transcript.md)
 - [Shishir Mehrotra](../episodes/shishir-mehrotra/transcript.md)
 - [Shreyas Doshi Live](../episodes/shreyas-doshi-live/transcript.md)
+- [Keith Coleman & Jay Baxter](../episodes/keith-coleman-jay-baxter/transcript.md)
+- [Nicole Forsgren 2.0](../episodes/nicole-forsgren-20/transcript.md)
+- [Peter Deng](../episodes/peter-deng/transcript.md)
+- [Tomer Cohen 2.0](../episodes/tomer-cohen-20/transcript.md)
+- [Wes Kao 2.0](../episodes/wes-kao-20/transcript.md)

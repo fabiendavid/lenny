@@ -21,3 +21,8 @@ Episodes discussing **hiring**:
 - [Nabeel S. Qureshi](../episodes/nabeel-s-qureshi/transcript.md)
 - [Pete Kazanjy](../episodes/pete-kazanjy/transcript.md)
 - [Phyl Terry](../episodes/phyl-terry/transcript.md)
+- [Bob Moesta 2.0](../episodes/bob-moesta-20/transcript.md)
+- [Casey Winters](../episodes/casey-winters_/transcript.md)
+- [Claire Hughes Johnson](../episodes/claire-hughes-johnson/transcript.md)
+- [Elena Verna 3.0](../episodes/elena-verna-30/transcript.md)
+- [Peter Deng](../episodes/peter-deng/transcript.md)

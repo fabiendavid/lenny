@@ -9,3 +9,4 @@ Episodes discussing **customer research**:
 - [Melissa Perri + Denise Tilles](../episodes/melissa-perri-denise-tilles/transcript.md)
 - [Patrick Campbell](../episodes/patrick-campbell/transcript.md)
 - [Shaun Clowes](../episodes/shaun-clowes/transcript.md)
+- [Jeff Weinstein](../episodes/jeff-weinstein/transcript.md)

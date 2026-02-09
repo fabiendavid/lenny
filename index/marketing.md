@@ -9,3 +9,5 @@ Episodes discussing **marketing**:
 - [Emily Kramer](../episodes/emily-kramer/transcript.md)
 - [Jason Feifer](../episodes/jason-feifer/transcript.md)
 - [Jonathan Becker](../episodes/jonathan-becker/transcript.md)
+- [April Dunford 2.0](../episodes/april-dunford-20/transcript.md)
+- [Elena Verna 3.0](../episodes/elena-verna-30/transcript.md)
