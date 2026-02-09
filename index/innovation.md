@@ -14,3 +14,5 @@ Episodes discussing **innovation**:
 - [David Placek](../episodes/david-placek/transcript.md)
 - [Fei Fei](../episodes/fei-fei/transcript.md)
 - [Gustaf Alstromer](../episodes/gustaf-alstromer/transcript.md)
+- [Dr. Fei Fei Li](../episodes/dr-fei-fei-li/transcript.md)
+- [Mihika Kapoor](../episodes/mihika-kapoor/transcript.md)
